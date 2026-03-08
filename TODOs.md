@@ -1,0 +1,6 @@
+- [ ] Get one game started and running correctly with the code as-is.
+- [ ] (consider) TypeScript, somehow, very probably via [azerothcore/eluna-ts](https://github.com/azerothcore/eluna-ts).
+   - option 1 (seems safest short-term): use [Eluna-Ports/ElunaAzerothCore](https://github.com/Eluna-Ports/ElunaAzerothCore) for the base and hope that the deviations from acore aren't so bad as to meaningfully restrict which C++ modules can be used here. **definitely** (as far as I'm concerned) prohibits playerbots, but that may be a blessing in disguise.
+   - option 2 (seems ideal long-term): use the usual base with [azerothcore/mod-ale](https://github.com/azerothcore/mod-ale) added as a normal module. probably going to be the hardest to get off the ground since it's an extra level of niche-within-a-niche, but it looks like ALE is where the acore project wants to take Lua stuff going forward, and if I can figure it out then I can probably contribute some more type declarations on top.
+   - regardless, this can't be a hard blocker (Lua is a real language, after all), but it will make everything harder if I don't have it
+- [ ] start adding location / item ideas I've had
